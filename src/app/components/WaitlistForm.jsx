@@ -8,7 +8,7 @@ export default function WaitlistForm() {
         e.preventDefault();
         setSuccess(null);
 
-        const res = await fetch("/api/send-email", {
+        const res = await fetch("/api/smtp-mailer", {
             method: "POST",
             headers: { "Content-Type": "application/json" },
             body: JSON.stringify({ email }),

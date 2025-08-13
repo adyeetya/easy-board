@@ -18,7 +18,7 @@ export async function POST(request) {
     const mailOptions = {
       from: email,
       to: 'hellotriptribe@gmail.com', // your email to receive the form data
-      subject: 'New Project Enquiry!',
+      subject: 'ezonboard.com - New Project Interest!',
       text: `From: ${email}\n`,
     }
     await transporter.sendMail(mailOptions)
